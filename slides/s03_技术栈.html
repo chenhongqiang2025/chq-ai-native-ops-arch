@@ -8,7 +8,7 @@
 </head>
 <body>
 <nav>
-  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="logo" href="../index.html"><span class="sq">CHQ</span><span>AI 原生参考架构</span></a>
   <a class="navlink" href="../index.html">总览</a>
   <span class="right">参考架构 · 03</span>
 </nav>
@@ -28,37 +28,52 @@
       <tbody>
         <tr>
           <td>前端</td>
-          <td>React 18 + TypeScript，或 Vue 3</td>
+          <td>React 18 + TypeScript（备选 Vue 3）</td>
           <td class="explain">用户看到和操作的界面；按组件拼装，类型检查在上线前就拦住拼写与类型错误。</td>
         </tr>
         <tr>
-          <td>后端</td>
-          <td>FastAPI / Spring Boot 3 / NestJS（择一）</td>
-          <td class="explain">承接页面请求、跑业务规则与流程编排的服务端程序，负责校验、权限与结果返回。</td>
+          <td>网关与鉴权</td>
+          <td>API 网关 + Bearer 身份令牌</td>
+          <td class="explain">入口统一拦一道：认调用者身份与权限范围、路由分发、限流；业务规则不下放到网关。</td>
+        </tr>
+        <tr>
+          <td>后端 API</td>
+          <td>FastAPI / Spring Boot 3（备选 NestJS）</td>
+          <td class="explain">承接页面请求、跑业务规则的服务端程序，负责校验、权限与结果返回；需支持异步与长任务。</td>
         </tr>
         <tr>
           <td>编排</td>
-          <td>LangGraph 确定性状态机</td>
+          <td>LangGraph 确定性状态机（备选自研轻量状态机）</td>
           <td class="explain">用一张确定的流程图把多步任务串起来：哪一步等人确认、哪一步可以回退，由图决定，不靠模型临场发挥。</td>
         </tr>
         <tr>
+          <td>模型服务接入</td>
+          <td>模型服务接入层（具体模型按合规要求选定）</td>
+          <td class="explain">模型只在节点内承担诊断、整理、草案等辅助职责；模型可替换，调用与成本可单独计量。</td>
+        </tr>
+        <tr>
           <td>缓存</td>
-          <td>Redis</td>
+          <td>Redis（本期可先用单实例内存缓存）</td>
           <td class="explain">临时记住会话上下文和常用数据，避免每次重复查询，响应更快。</td>
         </tr>
         <tr>
           <td>审计存储</td>
-          <td>PostgreSQL</td>
+          <td>PostgreSQL 等关系型库（可复用现有云库）</td>
           <td class="explain">持久保存业务表单、知识规则与审计记录，事后可追溯、可复核。</td>
         </tr>
         <tr>
+          <td>可观测</td>
+          <td>全链路调用追踪 + 运行日志</td>
+          <td class="explain">一次运行从入口到写回可回放；运行事件独立通道采集，不混入业务事实。</td>
+        </tr>
+        <tr>
           <td>部署</td>
-          <td>Docker，按需演进 K8s</td>
+          <td>Docker（规模化后再演进 K8s）</td>
           <td class="explain">先把程序连同运行环境打成一致的容器，保证各处跑起来一样；并发上来后再用编排工具自动扩缩容。</td>
         </tr>
         <tr>
           <td>集成</td>
-          <td>OData v2、OAuth2</td>
+          <td>标准 REST 接口、OAuth2</td>
           <td class="explain">对接现有系统时沿用的标准数据接口格式，以及统一的登录与授权方式。</td>
         </tr>
       </tbody>

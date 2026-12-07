@@ -8,7 +8,7 @@
 </head>
 <body>
 <nav>
-  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="logo" href="../index.html"><span class="sq">CHQ</span><span>AI 原生参考架构</span></a>
   <a class="navlink" href="../index.html">总览</a>
   <span class="right">参考架构 · 02</span>
 </nav>
@@ -74,12 +74,12 @@
   <div class="wrap">
     <div class="kicker">工程视角 · 六层单向依赖</div>
     <div class="grid c3">
-      <div class="card"><div class="no">L1</div><h3>展现层</h3><p>对话与表单界面、状态反馈、确认闸门；页面与后端走 REST。</p></div>
-      <div class="card"><div class="no">L2</div><h3>网关层</h3><p>入口鉴权、路由分发、请求校验与关联 ID 串联。</p></div>
-      <div class="card"><div class="no">L3</div><h3>编排层</h3><p>确定性状态机推进流程、条件路由、并行判定与回退。</p></div>
-      <div class="card"><div class="no">L4</div><h3>执行层</h3><p>SubAgent + Skill 包；Harness 控制下调用确定性能力与模型节点。</p></div>
-      <div class="card"><div class="no">L5</div><h3>集成层</h3><p>对接现有 SaaS 与企业能力，统一协议、身份与数据映射。</p></div>
-      <div class="card"><div class="no">L6</div><h3>基础设施层</h3><p>缓存、审计存储、容器与部署环境、日志与可观测底座。</p></div>
+      <div class="card"><div class="no">L6</div><h3>展现层</h3><p>对话与表单界面、状态反馈、确认闸门；页面与后端走 REST。</p></div>
+      <div class="card"><div class="no">L5</div><h3>网关层</h3><p>入口鉴权、路由分发、请求校验与关联 ID 串联。</p></div>
+      <div class="card"><div class="no">L4</div><h3>编排层</h3><p>确定性状态机推进流程、条件路由、并行判定与回退。</p></div>
+      <div class="card"><div class="no">L3</div><h3>执行层</h3><p>SubAgent + Skill 包；Harness 控制下调用确定性能力与模型节点。</p></div>
+      <div class="card"><div class="no">L2</div><h3>集成层</h3><p>对接现有 SaaS 与企业能力，统一协议、身份与数据映射。</p></div>
+      <div class="card"><div class="no">L1</div><h3>基础设施层</h3><p>缓存、审计存储、容器与部署环境、日志与可观测底座。</p></div>
     </div>
     <div class="note b" style="margin-top:24px"><strong>依赖规则：</strong>单向自上而下；编排层不感知展现细节，执行层不直接对外，集成层不内嵌业务规则。跨层数据通过约定合同与关联 ID 传递。</div>
   </div>
