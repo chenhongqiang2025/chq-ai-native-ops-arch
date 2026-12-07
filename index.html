@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>企业运营域 AI 原生重塑 · 通用参考架构</title>
 <link rel="stylesheet" href="assets/style.css">
+<script>(function(){try{var k=localStorage.getItem('chq_arch_ok')||sessionStorage.getItem('chq_arch_ok');if(!k){document.documentElement.style.visibility='hidden';location.replace('login.html');}}catch(e){}})();</script>
 </head>
 <body>
 <nav>
@@ -13,6 +14,7 @@
   <a class="navlink" href="slides/s02_六层架构.html">架构</a>
   <a class="navlink" href="slides/s06_agent_skill结构.html">Agent/Skill</a>
   <a class="navlink" href="appendix/a02_脱敏清单.html">脱敏清单</a>
+  <a class="navlink" id="logout" href="login.html">退出</a>
   <span class="right">参考架构 v1.0</span>
 </nav>
 
@@ -99,5 +101,14 @@
     <span>参考架构口径；接口为提案合同，未接生产</span>
   </div>
 </footer>
+<script>
+(function(){
+  var o=document.getElementById('logout');
+  if(o){o.addEventListener('click',function(){
+    try{localStorage.removeItem('chq_arch_ok');}catch(e){}
+    try{sessionStorage.removeItem('chq_arch_ok');}catch(e){}
+  });}
+})();
+</script>
 </body>
 </html>

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A2 高敏剥离清单 · AI 原生参考架构</title>
 <link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var k=localStorage.getItem('chq_arch_ok')||sessionStorage.getItem('chq_arch_ok');if(!k){document.documentElement.style.visibility='hidden';location.replace('../login.html');}}catch(e){}})();</script>
 </head>
 <body>
 <nav>
@@ -23,7 +24,7 @@
 
 <section>
   <div class="wrap">
-    <table>
+    <div class="table-scroll"><table>
       <thead><tr><th>类别</th><th>剥离内容</th><th>对外替代口径</th></tr></thead>
       <tbody>
         <tr><td>客户与系统真名</td><td>客户品牌名、车型/集团名、现有 SaaS 产品名、助手身份名</td><td>某大型跨国企业 / 现有 HR SaaS / 企业 AI 公共底座</td></tr>
@@ -35,7 +36,7 @@
         <tr><td>原型提示词占位</td><td>原型中的客户身份提示词与助手身份名</td><td>抽象为通用助手角色</td></tr>
         <tr><td>内网工程信息</td><td>后端仓库地址、端口、基线路径、演示脚本</td><td>不迁入交付目录，不进对外稿</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <div class="note red" style="margin-top:24px"><strong>发布前扫描：</strong>真名、代号、人名、时间戳、内网路径须零命中；提案未落地的接口不得表述为已实现。</div>
   </div>
 </section>

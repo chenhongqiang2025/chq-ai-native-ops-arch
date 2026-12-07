@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A4 能力边界与要素核对 · AI 原生参考架构</title>
 <link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var k=localStorage.getItem('chq_arch_ok')||sessionStorage.getItem('chq_arch_ok');if(!k){document.documentElement.style.visibility='hidden';location.replace('../login.html');}}catch(e){}})();</script>
 </head>
 <body>
 <nav>
@@ -24,7 +25,7 @@
 <section>
   <div class="wrap">
     <div class="kicker">一、本方案包含的能力要素</div>
-    <table>
+    <div class="table-scroll"><table>
       <thead><tr><th>要素</th><th>归属层级 / 位置</th></tr></thead>
       <tbody>
         <tr><td>Workflow / Human Approval Gate / Audit Trail</td><td>流程编排层</td></tr>
@@ -37,26 +38,26 @@
         <tr><td>场景池 → Backlog → 优先级 → 底座 Sprint / 场景 Sprint → Demo</td><td>场景收敛</td></tr>
         <tr><td>流程步骤 / 工作区 / 指令控制台 / 状态灯</td><td>旅程与工作区</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">二、本场景未采用（仅作边界备注，不画成既有组件）</div>
-    <table>
+    <div class="table-scroll"><table>
       <thead><tr><th>要素</th><th>边界口径</th><th>处置</th></tr></thead>
       <tbody>
         <tr><td>Sandbox 沙箱隔离</td><td>当前场景 Skill 不涉及本地命令等高危操作，未采用沙箱执行方式</td><td>仅在管控边界备注：高危命令类 Skill 才需沙箱；不作为本方案既有能力呈现</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">三、未纳入本架构图的概念类别</div>
-    <table>
+    <div class="table-scroll"><table>
       <thead><tr><th>概念类别</th><th>处置口径</th></tr></thead>
       <tbody>
         <tr><td>独立规格规范术语</td><td>本方案以 manifest / 目录合同承载规格约定，不另立术语</td></tr>
@@ -64,7 +65,7 @@
         <tr><td>其他平台产品组件</td><td>不进入本方案分层图，不在本稿表述为已具备</td></tr>
         <tr><td>交付组织角色编制与共创分工</td><td>属交付组织模式，另案沉淀，不混入本架构分层图</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <div class="note red" style="margin-top:24px"><strong>自检口径：</strong>上图要素与本表一一对应；任何不在第一类的概念，不得在方案页面中表述为已具备能力。</div>
   </div>
 </section>

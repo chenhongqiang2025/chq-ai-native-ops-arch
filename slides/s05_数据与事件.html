@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>05 五类数据与事件机制 · AI 原生参考架构</title>
 <link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var k=localStorage.getItem('chq_arch_ok')||sessionStorage.getItem('chq_arch_ok');if(!k){document.documentElement.style.visibility='hidden';location.replace('../login.html');}}catch(e){}})();</script>
 </head>
 <body>
 <nav>
@@ -37,14 +38,14 @@
 <section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">事件机制</div>
-    <table>
+    <div class="table-scroll"><table>
       <thead><tr><th>类别</th><th>语义</th><th>处理</th></tr></thead>
       <tbody>
         <tr><td>业务事件</td><td>过去式，通知某业务事实已发生</td><td>随业务同事务写入 Outbox</td></tr>
         <tr><td>运行事件</td><td>运维与可观测用途，不改变业务状态</td><td>独立通道采集，不混入业务事实</td></tr>
         <tr><td>Outbox</td><td>事件与业务记录同事务提交</td><td>独立发布、失败重试、按 event_id 去重</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 

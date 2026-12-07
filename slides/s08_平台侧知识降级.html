@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>08 平台侧：知识分层与降级 · AI 原生参考架构</title>
 <link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var k=localStorage.getItem('chq_arch_ok')||sessionStorage.getItem('chq_arch_ok');if(!k){document.documentElement.style.visibility='hidden';location.replace('../login.html');}}catch(e){}})();</script>
 </head>
 <body>
 <nav>
@@ -35,7 +36,7 @@
 <section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">异常降级矩阵</div>
-    <table>
+    <div class="table-scroll"><table>
       <thead><tr><th>异常情形</th><th>降级取向</th></tr></thead>
       <tbody>
         <tr><td>规则缺失</td><td>追问补充，转人工确认</td></tr>
@@ -45,7 +46,7 @@
         <tr><td>权限不足</td><td>拒绝执行，提示授权路径</td></tr>
         <tr><td>版本冲突 / 数据冲突 / 提案过期</td><td>冻结写入，提示版本核对</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 
