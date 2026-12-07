@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01 路线选择 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 01</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 01</div>
+    <h1>路线选择：叠加增强 vs AI 原生运营层</h1>
+    <p>从为什么受约束、有哪两条路径、到如何用受控 PoC 验证；本期明确不接的范围。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="whw">
+      <div class="col">
+        <div class="ch" style="color:var(--gold)">WHY · 现有 SaaS 约束</div>
+        <div class="cs">为什么难以在旧系统上长出自有 AI</div>
+        <div class="node-list">
+          <div class="node"><div class="ic">🔒</div><div><div class="nt">封闭系统</div><div class="nd">能力与流程被封装在既有产品内</div></div></div>
+          <div class="node"><div class="ic">💳</div><div><div class="nt">授权成本高</div><div class="nd">License 与调用消耗长期存在</div></div></div>
+          <div class="node"><div class="ic">🧭</div><div><div class="nt">厂商主导 AI 路线</div><div class="nd">AI 能力节奏由外部厂商决定</div></div></div>
+        </div>
+        <div class="branch a" style="margin-top:16px"><div class="bt">核心约束</div><div class="nd" style="font-size:13px">难以嵌入自有 AI，也难以按业务重设流程。</div></div>
+      </div>
+
+      <div class="col how">
+        <div class="ch" style="color:var(--green)">HOW · 两条战略路径</div>
+        <div class="cs">在旧系统上叠加，还是另建原生运营层</div>
+        <div class="branch a">
+          <div class="bt">路径 A：给旧系统叠加 AI</div>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip">任务级增强</span><span class="chip">表单流程改造</span><span class="chip">自有能力有限</span><span class="chip">仅增量收益</span>
+          </div>
+        </div>
+        <div class="branch b">
+          <div class="bt">路径 B：建设 AI 原生运营层（推荐 PoC 路径）</div>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip g">Workflow</span><span class="chip g">AI Agent</span><span class="chip g">Human Gate</span><span class="chip g">Write-back &amp; Audit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="ch" style="color:var(--green3)">WHAT · 受控 PoC 验证</div>
+        <div class="cs">先在小闭环里验证，再支撑后续决策</div>
+        <div class="node-list">
+          <div class="node"><div class="ic">🧭</div><div><div class="nt">可行性</div><div class="nd">路径与集成是否走得通</div></div></div>
+          <div class="node"><div class="ic">📈</div><div><div class="nt">价值</div><div class="nd">在真实场景中体现辅助价值</div></div></div>
+          <div class="node"><div class="ic">🛡️</div><div><div class="nt">治理</div><div class="nd">闸门、留痕与权限可控</div></div></div>
+        </div>
+        <div class="branch a" style="margin-top:16px"><div class="bt">产出</div><div class="nd" style="font-size:13px">作为旧系统未来替换路径的决策输入，不在本期替换生产系统。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="flow">
+      <div class="step"><div class="t">Workflow</div><div class="d">确定性流程状态机控节奏与状态</div></div>
+      <div class="step"><div class="t">AI Agent</div><div class="d">路由、诊断、追问、证据整理与草案</div></div>
+      <div class="step"><div class="t">Human Gate</div><div class="d">人在闸门处确认，AI 不自动审批/写生产</div></div>
+      <div class="step"><div class="t">Write-back &amp; Audit</div><div class="d">经确认写回，全过程留痕可追溯</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note"><strong>本期范围边界：</strong>本阶段不接学习管理系统（LMS）、不建独立 RAG、不替代 SSO 与全量权限治理；演示使用模拟数据，未接生产环境。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="../index.html">← 返回总览</a></span>
+    <span><a class="navlink" href="s02_六层架构.html">下一页：六层架构 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A2 高敏剥离清单 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · A2</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">APPENDIX A2</div>
+    <h1>高敏剥离清单</h1>
+    <p>以下类别不进入对外稿与公开仓库；公开版统一以"某大型跨国企业 / 现有 SaaS / 企业 AI 公共底座"等抽象表述替代。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <table>
+      <thead><tr><th>类别</th><th>剥离内容</th><th>对外替代口径</th></tr></thead>
+      <tbody>
+        <tr><td>客户与系统真名</td><td>客户品牌名、车型/集团名、现有 SaaS 产品名、助手身份名</td><td>某大型跨国企业 / 现有 HR SaaS / 企业 AI 公共底座</td></tr>
+        <tr><td>组织代号</td><td>组织与层级代号、班组/工作组代号、工作包编号</td><td>按职能角色族表述，不保留代号</td></tr>
+        <tr><td>人名与汇报层级</td><td>全部人名、职务链路、汇报关系具体到人</td><td>按发起人 / 指导委员会 / 转型团队等角色表述</td></tr>
+        <tr><td>时间戳</td><td>具体日期、周次、版本日期、会议时间</td><td>不写具体时间，仅留阶段顺序</td></tr>
+        <tr><td>客户业务规则</td><td>法人实体、人群清单、量表口径、强制分布比例、薪酬分位、用工场景术语、域内缩写</td><td>不进入通用方案；仅在示例层面抽象描述</td></tr>
+        <tr><td>文档明文标识</td><td>文档编号、交付对象、交付方团队、机密标注</td><td>去除编号与交付方信息</td></tr>
+        <tr><td>原型提示词占位</td><td>原型中的客户身份提示词与助手身份名</td><td>抽象为通用助手角色</td></tr>
+        <tr><td>内网工程信息</td><td>后端仓库地址、端口、基线路径、演示脚本</td><td>不迁入交付目录，不进对外稿</td></tr>
+      </tbody>
+    </table>
+    <div class="note red" style="margin-top:24px"><strong>发布前扫描：</strong>真名、代号、人名、时间戳、内网路径须零命中；提案未落地的接口不得表述为已实现。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="../index.html">← 返回总览</a></span>
+    <span><a class="navlink" href="a03_边界与未落地声明.html">下一页：边界声明 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

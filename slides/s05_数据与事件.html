@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>05 五类数据与事件机制 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 05</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 05</div>
+    <h1>五类数据与事件机制</h1>
+    <p>运行、表单、知识规则、审计、配置分库分责；业务事件与运行事件分离，Outbox 保证可靠投递。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="grid c3">
+      <div class="card"><h3>对话运行</h3><p>会话上下文、节点状态、运行过程中的临时数据。</p></div>
+      <div class="card"><h3>业务表单</h3><p>经人确认后写入的业务记录与版本快照。</p></div>
+      <div class="card"><h3>知识规则</h3><p>规则、模板、岗位与关系等可版本化的知识内容。</p></div>
+      <div class="card"><h3>审计事件</h3><p>采纳/修改/拒绝、写回与操作留痕，供追溯与复核。</p></div>
+      <div class="card"><h3>配置</h3><p>角色权限、编排参数、Skill 开关与环境配置。</p></div>
+      <div class="card g"><h3>通用字段</h3><p>created_by/at、updated_by/at、version、is_deleted，全表统一。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">事件机制</div>
+    <table>
+      <thead><tr><th>类别</th><th>语义</th><th>处理</th></tr></thead>
+      <tbody>
+        <tr><td>业务事件</td><td>过去式，通知某业务事实已发生</td><td>随业务同事务写入 Outbox</td></tr>
+        <tr><td>运行事件</td><td>运维与可观测用途，不改变业务状态</td><td>独立通道采集，不混入业务事实</td></tr>
+        <tr><td>Outbox</td><td>事件与业务记录同事务提交</td><td>独立发布、失败重试、按 event_id 去重</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="s04_调用与写接口.html">← 上一页</a></span>
+    <span><a class="navlink" href="s06_agent_skill结构.html">下一页：Agent/Skill 结构 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

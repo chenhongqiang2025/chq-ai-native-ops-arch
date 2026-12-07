@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>11 旅程与工作区 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 11</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 11</div>
+    <h1>业务旅程与 AI 原生工作区</h1>
+    <p>从表单驱动的旧体验，转向人受治理的 AI 原生体验：流程六步贯穿，工作区承载对话、运行、审批与证据。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">流程六步（通用示例，域内步骤按客户实际替换）</div>
+    <div class="flow">
+      <div class="step"><div class="t">准备</div><div class="d">Preparation</div></div>
+      <div class="step"><div class="t">自评</div><div class="d">Self Assessment</div></div>
+      <div class="step"><div class="t">经理评估</div><div class="d">Supervisor Assessment</div></div>
+      <div class="step"><div class="t">校准</div><div class="d">Calibration</div></div>
+      <div class="step"><div class="t">沟通</div><div class="d">Communication</div></div>
+      <div class="step"><div class="t">关闭 / 写回</div><div class="d">Close / Write-back</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="compare">
+      <div class="cmp">
+        <h3>原有体验 · 表单驱动</h3>
+        <ul>
+          <li>找数据</li>
+          <li>填表单</li>
+          <li>审表单</li>
+          <li>对齐结果</li>
+          <li>讨论结论</li>
+          <li>关闭周期</li>
+        </ul>
+      </div>
+      <div class="cmp new">
+        <h3>AI 原生体验 · 人受治理</h3>
+        <ul>
+          <li>Agent 入口引导发起</li>
+          <li>对话中补充关键事实</li>
+          <li>AI 出草案，人确认</li>
+          <li>证据面板可核对来源</li>
+          <li>风险与差异主动提示</li>
+          <li>确认后受控写回</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="grid c2">
+      <div class="console">
+        <div class="ch" style="font-weight:800;margin-bottom:12px">工作区 Workspace</div>
+        <div class="chips">
+          <span class="chip">HR Agent 入口</span><span class="chip">历史记录</span><span class="chip">Agent 运行台</span><span class="chip">审批检查点</span><span class="chip">引导式对话</span><span class="chip">证据面板</span><span class="chip">AI 建议</span><span class="chip">产物工作区</span>
+        </div>
+        <div class="chat" style="margin-top:18px">
+          <div class="bubble ai">AI：开始本次评审……</div>
+          <div class="bubble user">用户：补充关键业绩……</div>
+          <div class="bubble ai">AI：草案已就绪，待确认……</div>
+        </div>
+      </div>
+      <div class="console">
+        <div class="ch" style="font-weight:800;margin-bottom:12px">指令控制台 Command Console</div>
+        <div class="cmd"><span class="k">run workflow</span><span>启动流程</span></div>
+        <div class="cmd"><span class="k">invoke agent</span><span>调用智能体</span></div>
+        <div class="cmd"><span class="k">call skill</span><span>调用技能能力包</span></div>
+        <div class="cmd"><span class="k">prepare evidence</span><span>整理证据</span></div>
+        <div class="cmd"><span class="k">flag risk</span><span>标注风险</span></div>
+        <div class="cmd"><span class="k">await confirmation</span><span>等待人工确认</span></div>
+        <div class="state-row">
+          <div class="state"><span class="dot"></span>Human confirmed 人已确认</div>
+          <div class="state"><span class="dot"></span>Write-back ready 可写回</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note"><strong>参与角色：</strong>流程管理员 / 员工 / 经理 / 业务伙伴；AI Agent 作为 System 角色参与，不替代人的确认与决策。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="s09_人侧能力转移.html">← 上一页</a></span>
+    <span><a class="navlink" href="s10_成本度量口径.html">下一页：成本度量 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

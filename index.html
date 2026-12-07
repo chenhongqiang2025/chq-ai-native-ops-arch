@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企业运营域 AI 原生重塑 · 通用参考架构</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="slides/s01_路线选择.html">路线</a>
+  <a class="navlink" href="slides/s02_六层架构.html">架构</a>
+  <a class="navlink" href="slides/s06_agent_skill结构.html">Agent/Skill</a>
+  <a class="navlink" href="appendix/a02_脱敏清单.html">脱敏清单</a>
+  <span class="right">参考架构 v1.0</span>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">REFERENCE ARCHITECTURE · v1.0</div>
+    <h1>企业运营域的<br><span class="g">AI 原生重塑</span>通用参考架构</h1>
+    <p class="sub">从旧系统叠加 AI 的增量增强，走向独立的 AI 原生运营层：Workflow → AI Agent → Human Gate → Write-back &amp; Audit。HR 绩效域为首个落地示例，方案层结论跨企业可迁移。</p>
+    <div class="rule"></div>
+    <div class="meta">
+      <div><div class="n">2</div><div class="l">演进路线</div></div>
+      <div><div class="n">6</div><div class="l">单向依赖分层</div></div>
+      <div><div class="n">4</div><div class="l">级 Agent/Skill 结构</div></div>
+      <div><div class="n">4</div><div class="l">维成功度量口径</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">STATUS</div>
+    <h2>本稿状态与门禁</h2>
+    <p class="lead">本稿为跨企业可迁移的参考架构方案；技术选型为参考，接口为提案合同，演示使用模拟数据，未接生产环境。</p>
+    <div class="grid c3">
+      <div class="card y"><div class="no">01</div><h3>架构闭环</h3><p>路线、分层、技术栈、能力结构、人机边界与度量口径成体系对应。</p></div>
+      <div class="card g"><div class="no">02</div><h3>脱敏剥离</h3><p>客户与系统真名、组织代号、人名、时间戳、域内规则、内网工程信息均不进入本稿（见附页 a02）。</p></div>
+      <div class="card"><div class="no">03</div><h3>示例定位</h3><p>HR 绩效域仅作首个示例；方案层结论面向通用企业运营域抽象。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">GENERAL LAYER</div>
+    <h2>通用层骨架</h2>
+    <p class="lead">只沉淀跨企业可迁移的架构与机制，不写入任一客户的业务规则细节。</p>
+    <div class="grid c3">
+      <div class="card"><div class="no">①</div><h3>AI 原生路线</h3><p>旧系统叠 AI 的任务级增强，对比建设独立 AI 原生运营层，并声明本期不接的范围边界。</p></div>
+      <div class="card"><div class="no">②</div><h3>技术栈与分层</h3><p>六层单向依赖、参考选型、调用方式边界、写接口四件套与五类数据分离。</p></div>
+      <div class="card"><div class="no">③</div><h3>Agent / Skill 结构</h3><p>路由 → 主 Agent → SubAgent → Skill；状态机、机器合同、追溯三机制。</p></div>
+      <div class="card"><div class="no">④</div><h3>企业侧</h3><p>角色族、治理结构与四个工作包；场景池到 Story Backlog 到 Sprint Demo 的收敛路径。</p></div>
+      <div class="card"><div class="no">⑤</div><h3>平台侧</h3><p>知识规则分层、缺失即降级、异常降级矩阵、可复用底座跨域复制。</p></div>
+      <div class="card"><div class="no">⑥</div><h3>人侧与能力转移</h3><p>AI 出证据与草案、人做确认；能力沉淀为 playbook 与 CoE，向其他组织复制。</p></div>
+    </div>
+    <div class="note" style="margin-top:28px"><strong>成本与度量：</strong>只保留成本维度与四维成功指标的口径，不写降本百分比，不写未经核实的周期与人天。</div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">PAGES</div>
+    <h2>主内容页</h2>
+    <div class="toc">
+      <a href="slides/s01_路线选择.html"><span class="idx">01</span><span><span class="tt">路线选择</span><div class="ds">两条演进路线对比与本期范围边界</div></span></a>
+      <a href="slides/s02_六层架构.html"><span class="idx">02</span><span><span class="tt">六层单向依赖架构</span><div class="ds">展现 / 网关 / 编排 / 执行 / 集成 / 基础设施</div></span></a>
+      <a href="slides/s03_技术栈.html"><span class="idx">03</span><span><span class="tt">参考技术栈</span><div class="ds">前端、后端、编排、缓存、审计、部署、集成选型</div></span></a>
+      <a href="slides/s04_调用与写接口.html"><span class="idx">04</span><span><span class="tt">调用边界与写接口合同</span><div class="ds">REST / 状态机 / MCP 边界；身份令牌、幂等键、版本、关联 ID</div></span></a>
+      <a href="slides/s05_数据与事件.html"><span class="idx">05</span><span><span class="tt">五类数据与事件机制</span><div class="ds">运行/表单/知识规则/审计/配置；Outbox 同事务提交与去重</div></span></a>
+      <a href="slides/s06_agent_skill结构.html"><span class="idx">06</span><span><span class="tt">Agent / SubAgent / Skill 结构</span><div class="ds">四级结构、SubAgent 四状态、manifest 机器合同、追溯三机制</div></span></a>
+      <a href="slides/s07_企业侧角色治理.html"><span class="idx">07</span><span><span class="tt">企业侧：角色、治理与场景收敛</span><div class="ds">角色族、治理结构、四工作包、场景到 Sprint 的收敛路径</div></span></a>
+      <a href="slides/s08_平台侧知识降级.html"><span class="idx">08</span><span><span class="tt">平台侧：知识分层与降级</span><div class="ds">知识规则分层、缺失即追问、异常降级矩阵、可复用底座</div></span></a>
+      <a href="slides/s09_人侧能力转移.html"><span class="idx">09</span><span><span class="tt">人侧：辅助边界与能力转移</span><div class="ds">AI 辅助清单、人确认闸门、playbook 与 CoE 复制路径</div></span></a>
+      <a href="slides/s10_成本度量口径.html"><span class="idx">10</span><span><span class="tt">成本维度与度量口径</span><div class="ds">成本维度、四维成功指标；不写百分比与人天</div></span></a>
+      <a href="slides/s11_旅程与工作区.html"><span class="idx">11</span><span><span class="tt">业务旅程与 AI 原生工作区</span><div class="ds">流程六步、新旧体验对比、工作区线框、指令控制台与状态机</div></span></a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">APPENDIX</div>
+    <h2>附页</h2>
+    <div class="toc">
+      <a href="appendix/a02_脱敏清单.html"><span class="idx">A2</span><span><span class="tt">高敏剥离清单</span><div class="ds">不进对外稿与公开仓库的标识类别</div></span></a>
+      <a href="appendix/a03_边界与未落地声明.html"><span class="idx">A3</span><span><span class="tt">边界与未落地声明</span><div class="ds">参考架构口径、提案合同、模拟数据、未接生产</div></span></a>
+      <a href="appendix/a04_要素证据归属.html"><span class="idx">A4</span><span><span class="tt">能力边界与要素核对</span><div class="ds">已含能力 / 本场景未采用 / 未纳入概念三类核对表</div></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>CHQ 参考方案 · v1.0 · 2026-12-07</span>
+    <span>参考架构口径；接口为提案合同，未接生产</span>
+  </div>
+</footer>
+</body>
+</html>

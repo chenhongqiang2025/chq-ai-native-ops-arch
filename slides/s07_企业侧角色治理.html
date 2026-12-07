@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>07 企业侧：角色、治理与场景收敛 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 07</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 07</div>
+    <h1>企业侧：角色、治理与场景收敛</h1>
+    <p>角色族各有职责与权限边界；治理结构按工作包推进；场景从候选池经优先级收敛到两个 Sprint 与 Demo。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">角色族（职责划分标准）</div>
+    <div class="tags">
+      <span class="tag">流程管理员</span><span class="tag">员工</span><span class="tag">直属经理</span>
+      <span class="tag">业务伙伴</span><span class="tag">管理监控</span><span class="tag">薪酬运营</span>
+      <span class="tag">培训方</span><span class="tag g">AI Agent（System 角色）</span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">场景收敛：从候选池到 Sprint Demo</div>
+    <div class="funnel">
+      <div class="f-stage w90">
+        <div class="ft">场景池 Scenario Pool</div>
+        <div class="chips" style="justify-content:center;margin-top:8px">
+          <span class="chip">目标类</span><span class="chip">绩效类</span><span class="chip">校准类</span><span class="chip">薪酬类</span>
+        </div>
+      </div>
+      <div class="f-stage w72">
+        <div class="ft">Story Backlog</div>
+        <div class="fd">形成可排期的需求条目（示例：目标准备 / 自评 / 经理复核 / 校准支持 / 薪酬复核 / 决策写回）</div>
+      </div>
+      <div class="f-stage w56">
+        <div class="ft">优先级排序</div>
+        <div class="f-priority" style="margin-top:8px">
+          <span class="chip">高业务价值</span><span class="chip">Demo 适配</span><span class="chip">风险可控</span><span class="chip">能力可复用</span>
+        </div>
+      </div>
+      <div class="f-stage w40">
+        <div class="ft">Sprint 1 底座</div>
+        <div class="fd">编排核心 / Agent·Skill 登记 / 上下文管理 / 数据访问 / 流程状态 / 审计留痕</div>
+      </div>
+      <div class="f-stage w40">
+        <div class="ft">Sprint 2 业务场景</div>
+        <div class="fd">在底座上交付选定业务场景示例</div>
+      </div>
+      <div class="f-stage w72" style="background:var(--bg)">
+        <div class="ft">Sprint Demo</div>
+        <div class="fd">展示跑通的流程；验证 AI 原生能力是否成立</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">治理结构与四个工作包</div>
+    <div class="grid c3">
+      <div class="card"><h3>发起人 / 指导委员会 / 转型团队</h3><p>分层授权与决策；转型团队统筹交付节奏与争议升级。</p></div>
+      <div class="card"><h3>To-be 旅程</h3><p>梳理目标流程与人机分工，明确闸门与写回点。</p></div>
+      <div class="card"><h3>Agent &amp; Skill</h3><p>能力拆解、Skill 合同与复用沉淀。</p></div>
+      <div class="card"><h3>技术方案</h3><p>架构分层、集成方式、数据与审计落地。</p></div>
+      <div class="card"><h3>验证</h3><p>测试用例、Issue log、SIT/UAT 确认报告。</p></div>
+      <div class="card g"><h3>敏捷 Sprint</h3><p>Workshop 与分组研讨驱动迭代，逐段验证。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note"><strong>人机边界：</strong>AI 出证据与草案、Workflow 控状态与写回、人做确认；AI 不自动审批、不自动评分、不绕过权限写生产，正式写入必须经过 HITL 闸门。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="s06_agent_skill结构.html">← 上一页</a></span>
+    <span><a class="navlink" href="s08_平台侧知识降级.html">下一页：平台侧 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

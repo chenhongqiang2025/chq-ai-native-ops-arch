@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A4 能力边界与要素核对 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · A4</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">APPENDIX A4 · 能力边界</div>
+    <h1>能力边界与要素核对</h1>
+    <p>上图要素均对应方案依据中已核验的机制；本场景未采用的手段只作边界备注，其余概念不表述为已具备能力。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">一、本方案包含的能力要素</div>
+    <table>
+      <thead><tr><th>要素</th><th>归属层级 / 位置</th></tr></thead>
+      <tbody>
+        <tr><td>Workflow / Human Approval Gate / Audit Trail</td><td>流程编排层</td></tr>
+        <tr><td>Lead Agents / Subagents</td><td>智能体层</td></tr>
+        <tr><td>User Context / Evidence Traceability / Rule Validation / Performance Summary / Controlled Write-back</td><td>可复用技能服务</td></tr>
+        <tr><td>Model Service / Knowledge Base / Data Access / Runtime</td><td>AI 底座</td></tr>
+        <tr><td>Agent / Skill Registry（清单 · 版本 · Owner）</td><td>能力登记</td></tr>
+        <tr><td>Harness（技能管控执行）</td><td>执行层</td></tr>
+        <tr><td>HITL 人工确认闸门</td><td>人机边界</td></tr>
+        <tr><td>场景池 → Backlog → 优先级 → 底座 Sprint / 场景 Sprint → Demo</td><td>场景收敛</td></tr>
+        <tr><td>流程步骤 / 工作区 / 指令控制台 / 状态灯</td><td>旅程与工作区</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">二、本场景未采用（仅作边界备注，不画成既有组件）</div>
+    <table>
+      <thead><tr><th>要素</th><th>边界口径</th><th>处置</th></tr></thead>
+      <tbody>
+        <tr><td>Sandbox 沙箱隔离</td><td>当前场景 Skill 不涉及本地命令等高危操作，未采用沙箱执行方式</td><td>仅在管控边界备注：高危命令类 Skill 才需沙箱；不作为本方案既有能力呈现</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">三、未纳入本架构图的概念类别</div>
+    <table>
+      <thead><tr><th>概念类别</th><th>处置口径</th></tr></thead>
+      <tbody>
+        <tr><td>独立规格规范术语</td><td>本方案以 manifest / 目录合同承载规格约定，不另立术语</td></tr>
+        <tr><td>独立评测集与交付手册体系</td><td>本期不设独立评测集与运行手册条目；评测与留痕并入审计追溯机制</td></tr>
+        <tr><td>其他平台产品组件</td><td>不进入本方案分层图，不在本稿表述为已具备</td></tr>
+        <tr><td>交付组织角色编制与共创分工</td><td>属交付组织模式，另案沉淀，不混入本架构分层图</td></tr>
+      </tbody>
+    </table>
+    <div class="note red" style="margin-top:24px"><strong>自检口径：</strong>上图要素与本表一一对应；任何不在第一类的概念，不得在方案页面中表述为已具备能力。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="a03_边界与未落地声明.html">← 上一页</a></span>
+    <span><a class="navlink" href="../index.html">返回总览 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

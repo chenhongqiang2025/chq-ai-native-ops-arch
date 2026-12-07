@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>06 Agent / SubAgent / Skill 结构 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 06</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 06</div>
+    <h1>Agent / SubAgent / Skill 能力结构</h1>
+    <p>四级职责分离；状态可判定，Skill 有机器合同，全链路可追溯；管控与隔离边界明确。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="stack">
+      <div class="layer">
+        <div><div class="lt">路由模块</div><div class="ld">跨业务识别意图，决定进入哪个业务主 Agent</div></div>
+        <div class="chips"><span class="chip">意图识别</span><span class="chip">置信度</span><span class="chip">交接字段</span></div>
+      </div>
+      <div class="layer">
+        <div><div class="lt">业务主 Agent · Lead Agent</div><div class="ld">业务内字段识别、计划制定与 SubAgent 派发</div></div>
+        <div class="chips"><span class="chip g">计划层判定并行</span><span class="chip g">上下文交接</span></div>
+      </div>
+      <div class="layer">
+        <div><div class="lt">执行 SubAgent</div><div class="ld">承接任务节点，调用 Skill，回传状态与结果</div></div>
+        <div class="chips">
+          <span class="chip">COMPLETED 完成</span><span class="chip">NEED_USER_INPUT 待补信息</span><span class="chip">PENDING_CONFIRMATION 待确认</span><span class="chip">FAILED 失败</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div><div class="lt">可复用 Skill 服务</div><div class="ld">受 Harness 控制执行；能力登记在 Agent / Skill Registry</div></div>
+        <div class="chips">
+          <span class="chip">User Context 用户上下文</span><span class="chip">Evidence Traceability 证据追溯</span><span class="chip">Rule Validation 规则校验</span><span class="chip">Performance Summary 结果汇总</span><span class="chip">Controlled Write-back 受控写回</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Skill 包结构与机器合同</div>
+    <div class="grid c2">
+      <div class="card">
+        <h3>Skill 包组成</h3>
+        <p>SKILL.md（说明）+ manifest.json（合同）+ handler.py（执行）+ tests（测试）+ references（参考资料）。</p>
+      </div>
+      <div class="card">
+        <h3>manifest 字段</h3>
+        <p>code / version / side_effect / permissions / risk / timeout / max_attempts / input_schema / output_schema。</p>
+      </div>
+    </div>
+    <div class="note b" style="margin-top:18px"><strong>确定性规则走代码：</strong>规则、校验、计算交给代码执行，不交给模型自由发挥；模型只做诊断、整理、草案等辅助。</div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">追溯三机制</div>
+    <div class="grid c3">
+      <div class="card"><h3>trace_id 串联</h3><p>一次运行从入口到写回全链路可回放。</p></div>
+      <div class="card"><h3>能力编号 + 来源 + 规则版本</h3><p>每条结论绑定能力出处与所用规则版本。</p></div>
+      <div class="card"><h3>人工处置审计</h3><p>采纳 / 修改 / 拒绝均绑定审计记录。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note red"><strong>管控与隔离边界（按现有场景证据）：</strong>HITL 人工确认闸门贯穿关键节点；Skill 由 Harness 统一管控调用。沙箱隔离（Sandbox）仅在 Skill 涉及本地命令等高危操作时才需要——<strong>本期场景不涉及高危操作，未采用沙箱执行方式</strong>，不作为既有组件呈现。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="s05_数据与事件.html">← 上一页</a></span>
+    <span><a class="navlink" href="s07_企业侧角色治理.html">下一页：企业侧 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

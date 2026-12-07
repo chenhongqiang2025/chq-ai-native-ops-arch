@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>08 平台侧：知识分层与降级 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 08</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 08</div>
+    <h1>平台侧：知识分层、降级与可复用底座</h1>
+    <p>规则分层管理，缺失即降级追问；异常有矩阵兜底；底座能力可跨域复制。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">知识规则分层</div>
+    <div class="grid c3">
+      <div class="card"><h3>规则层</h3><p>确定性规则、校验口径，以代码与版本化配置承载。</p></div>
+      <div class="card"><h3>知识层</h3><p>岗位、目标、绩效、校准、薪酬、发展、培训、汇报关系、权限、模板、历史记录等类别。</p></div>
+      <div class="card"><h3>降级原则</h3><p>规则缺失时降级为追问与人工确认，不编造规则结果。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">异常降级矩阵</div>
+    <table>
+      <thead><tr><th>异常情形</th><th>降级取向</th></tr></thead>
+      <tbody>
+        <tr><td>规则缺失</td><td>追问补充，转人工确认</td></tr>
+        <tr><td>证据不足</td><td>列出缺口，不强行给结论</td></tr>
+        <tr><td>模型不可用</td><td>回退确定性流程或人工通道</td></tr>
+        <tr><td>Skill 失败</td><td>记录失败状态，进入重试/人工分支</td></tr>
+        <tr><td>权限不足</td><td>拒绝执行，提示授权路径</td></tr>
+        <tr><td>版本冲突 / 数据冲突 / 提案过期</td><td>冻结写入，提示版本核对</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note b"><strong>可复用底座：</strong>平台能力、数据架构与模型模块化；核心 Agent 与领域 Skill 沉淀后可跨业务域复制，避免每个域从零重建。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="s07_企业侧角色治理.html">← 上一页</a></span>
+    <span><a class="navlink" href="s09_人侧能力转移.html">下一页：人侧 →</a></span>
+  </div>
+</footer>
+</body>
+</html>

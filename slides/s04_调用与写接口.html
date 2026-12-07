@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 调用边界与写接口合同 · AI 原生参考架构</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="../index.html"><span class="sq">CH</span><span>AI 原生参考架构</span></a>
+  <a class="navlink" href="../index.html">总览</a>
+  <span class="right">参考架构 · 04</span>
+</nav>
+
+<header class="subhead">
+  <div class="wrap">
+    <div class="kicker">SLIDE 04</div>
+    <h1>调用边界与写接口合同</h1>
+    <p>按暴露范围区分调用方式；写入动作必须带身份、幂等、版本与关联追溯。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">调用方式边界</div>
+    <div class="grid c2">
+      <div class="card"><h3>页面 ↔ 后端</h3><p>走 REST 接口，承载交互请求与状态回显。</p></div>
+      <div class="card"><h3>入口 Agent → 业务 Agent</h3><p>LangGraph 条件路由，交接意图、域与置信度。</p></div>
+      <div class="card"><h3>业务 Agent → SubAgent</h3><p>任务节点派发，携带上下文与输入合同。</p></div>
+      <div class="card"><h3>SubAgent → Skill</h3><p>Skill Harness 控制下调用 Python 模块；内部 Skill 不经 MCP。</p></div>
+      <div class="card"><h3>对外公开能力</h3><p>仅对外暴露的能力可走 MCP；内部能力不由此通道。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">写接口四件套</div>
+    <div class="grid c4">
+      <div class="card y"><h3>身份令牌</h3><p>Bearer 令牌确认调用者身份与权限范围。</p></div>
+      <div class="card y"><h3>幂等键</h3><p>Idempotency-Key 防止重复写入与重复副作用。</p></div>
+      <div class="card y"><h3>版本号</h3><p>If-Match 校验数据版本，避免覆盖冲突。</p></div>
+      <div class="card y"><h3>关联 ID</h3><p>X-Correlation-ID 串联一次业务链路的全部节点。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note red"><strong>未落地声明：</strong>接口字段为提案合同骨架，当前为模拟数据，未接生产；对外不得表述为已实现接口。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><a class="navlink" href="s03_技术栈.html">← 上一页</a></span>
+    <span><a class="navlink" href="s05_数据与事件.html">下一页：数据与事件 →</a></span>
+  </div>
+</footer>
+</body>
+</html>
